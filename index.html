@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intrusion Detection System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <meta http-equiv="refresh" content="1">
+</head>
+<body>
+<div class="container text-center text-white bg-dark p-5">
+    <h1> Intrusion Detection System </h1>
+</div>
+
+<div class="container mt-3">
+    <div class="alert alert-{{color}} text-center">
+        <h2>{{status}}</h2>
+    </div>
+</div>
+
+<div class="card mt-3 text-center">
+    <div class="card-header"><h3>PIR Motion Status</h3></div>
+    <div class="card-body"><h4>{{pir}}</h4></div>
+</div>
+
+<div class="card mt-3 text-center">
+    <div class="card-header"><h3>Magnetic Door Status</h3></div>
+    <div class="card-body"><h4>{{door}}</h4></div>
+</div>
+
+<div class="card mt-3 text-center">
+    <div class="card-header"><h3>Target Distance (Ultrasonic)</h3></div>
+    <div class="card-body"><h4>{{dist}} cm</h4></div>
+</div>
+
+</body>
+</html>
